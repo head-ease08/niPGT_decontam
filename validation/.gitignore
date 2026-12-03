@@ -1,0 +1,16 @@
+*.bam
+*.bai
+*.bed
+*.fastq*
+*.fa
+*.fasta
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+env/
+*.log
+.env
+.DS_Store
+
+*.swp
+*.swo

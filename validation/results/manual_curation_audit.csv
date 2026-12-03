@@ -1,0 +1,7 @@
+sample,TE biopsy,category_automatic,category,review_automatic,needs_manual_review,segment_boundary_ambiguous,manual_curation_reason
+PBAT_S20_B5,"Mosaic：46,XY,+5q23-qter,+20pter-p12",Other/review,Mosaic,True,False,False,Mosaic prefix parsing issue
+PBAT_S23_B5,"Mosaic：46,XY,+18q22-qter",Other/review,Mosaic,True,False,False,Mosaic prefix parsing issue
+PBAT_S26_B5,"Mosaic：46,XY,+18q21-qter",Other/review,Mosaic,True,False,False,Mosaic prefix parsing issue
+PBAT_S196_B14,"46,XX,+14q11q24(mosaic),-14q24-qter",Other/review,Mosaic,True,True,True,Nonstandard segment boundary notation
+PBAT_S212_B16,"46,XY,-14q21qter",Other/review,Segmental,True,True,True,Nonstandard segment boundary notation
+PBAT_S214_B16,"47,XX,+20q12qter(mosaic),+21",Other/review,Mosaic,True,True,True,Mosaic segmental gain and whole-chromosome gain

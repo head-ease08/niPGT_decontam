@@ -1,0 +1,8 @@
+cohort,n_samples,n_euploid,n_XY,n_mosaic,median_mapped_reads
+cohort_raw,193,90,91,14,4583687.0
+cohort_retention,79,49,35,6,4324222.0
+cohort_threshold,78,48,35,6,4348331.5
+cohort_Y_candidate,35,21,35,4,4324222.0
+cohort_CNV_candidate,79,49,35,6,4324222.0
+cohort_CNV_simple,68,49,29,0,4243524.0
+cohort_downsampling_candidate,79,49,35,6,4324222.0
