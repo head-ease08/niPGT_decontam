@@ -1,0 +1,3 @@
+[submodule "WisecondorX"]
+	path = WisecondorX
+	url = git@github.com:head-ease08/WisecondorX.git
